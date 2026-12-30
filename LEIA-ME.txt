@@ -1,0 +1,18 @@
+E.xess 1.0.3 - mod de terror de xadrez (Minecraft 1.20.1 / Forge)
+
+COMO ATUALIZAR NO GITHUB
+1. Extraia o zip e abra a pasta "exess".
+2. No seu repositorio: botao "Add file" > "Upload files".
+3. Selecione TUDO dentro da pasta (Ctrl+A) e arraste (inclusive a pasta .github). Os arquivos com o mesmo nome sao substituidos.
+4. Clique em "Commit changes". Abra a aba "Actions", espere ficar verde e baixe o artifact.
+5. No jogo: APAGUE o E.xess antigo da pasta mods antes de colocar o novo (dois E.xess juntos dao erro).
+   O arquivo novo se chama E.xess.1.0.3.jar.
+
+COMANDOS DE TESTE (precisa de permissao de operador / cheats)
+  /exess invocar peao|rainha|torre|bispo|cavalo|mittens|nightmare|rei
+  /exess status   -> mostra o dia, se e noite e quais pecas estao em campo
+  /exess gato     -> liga a fase final do Gato (normalmente so no dia 20)
+  /time set 13000 -> vira noite (as pecas so nascem de noite)
+  /time add 72000 -> avanca 3 dias, etc.
+
+AJUSTES (tempos, chances, distancias): src/main/java/com/exess/mod/Balance.java
